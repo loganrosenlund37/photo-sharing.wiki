@@ -5,7 +5,7 @@
 `
 {
   weeklyPrompts: [
-    "Superman's Bracelet",
+    {name: "Superman's Bracelet", id: 1}
     "Batman's Tie",
     "Flash's Bath Robe",
     "Green Lantern's Necklace",
