@@ -17,7 +17,7 @@
   - Sent: Name
   - Returned: success or fail
 - View
-  - Sent: filters
+  - Sent: filters (current week or not)
   - Returned: success or fail
 - Vote
   - Sent: prompt_id
