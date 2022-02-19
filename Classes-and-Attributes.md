@@ -22,6 +22,7 @@
 - Users
   - account
   - name
+  - profile pic
   - email
   - password
   - token
