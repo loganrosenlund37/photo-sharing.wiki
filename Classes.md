@@ -1,4 +1,27 @@
 - Pictures
+  - id
+  - file location
+  - mime type
+  - user_id
+  - prompt_id
+  - hidden
+  - vote count
 - Prompts
-- Votes
+  - id
+  - name
+  - user_id
+  - vote count
+- Picture Votes
+  - id
+  - user_id
+  - picture_id
+- Prompt Votes
+  - id
+  - user_id
+  - prompt_id
 - Users
+  - account
+  - name
+  - email
+  - password
+  - token
